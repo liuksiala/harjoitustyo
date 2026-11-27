@@ -1,0 +1,48 @@
+$ ./my-cat bar.txt toinen.txt
+this line has foo in it
+so does this foolish line; do you see where?
+even this line, which has barfood in it, will be printed.
+this line has Foo, not matching
+no match here
+Toinen tiedosto
+$ ./my-cat; echo $?
+0
+$ ./my-cat eiole.txt; echo $?
+my-cat: cannot open file
+1
+
+$ ./my-grep foo bar.txt
+this line has foo in it
+so does this foolish line; do you see where?
+even this line, which has barfood in it, will be printed.
+$ cat bar.txt | ./my-grep line
+this line has foo in it
+so does this foolish line; do you see where?
+even this line, which has barfood in it, will be printed.
+this line has Foo, not matching
+$ ./my-grep; echo $?
+my-grep: searchterm [file ...]
+1
+$ ./my-grep foo eiole.txt; echo $?
+my-grep: cannot open file
+1
+
+$ cat file.txt
+aaaaaaaaaabbbb
+$ ./my-zip file.txt > file.z
+$ ls -l file.txt file.z
+15 file.txt
+15 file.z
+$ od -A d -t x1 file.z
+0000000 0a 00 00 00 61 04 00 00 00 62 01 00 00 00 0a
+0000015
+$ ./my-unzip file.z
+aaaaaaaaaabbbb
+$ ./my-zip file.txt toinen.txt > kaksi.z && ./my-unzip kaksi.z
+aaaaaaaaaabbbb
+Toinen tiedosto
+$ ./my-zip; ./my-unzip
+my-zip: file1 [file2 ...]
+my-unzip: file1 [file2 ...]
+$ ./my-zip GPL-3 > gpl.z && ./my-unzip gpl.z | cmp - GPL-3 && echo identtinen
+identtinen

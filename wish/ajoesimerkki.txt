@@ -1,0 +1,33 @@
+$ ./wish   (interaktiivinen tila)
+wish> hello world
+wish> batch.txt
+hei.sh
+wish> wish> wish: ls: command not found (path is empty)
+wish> wish> skripti ajettu: parametri
+wish> wish> batch.txt
+wish> wish> ls: cannot access 'eiole': No such file or directory
+wish> eka
+toka
+kolmas
+wish> ei odota sleepia
+wish> wish: cd: expected exactly one argument, got 0
+wish> wish: cd: expected exactly one argument, got 2
+wish> wish: cd: /eiole: No such file or directory
+wish> wish: eiole: command not found
+wish> wish: redirection: missing output file
+wish> wish: redirection: exactly one output file allowed
+wish> wish: redirection: only one '>' operator allowed
+wish> wish: redirection: no command before '>'
+wish> wish> wish: exit: takes no arguments
+wish> paluuarvo 0
+
+$ ./wish batch.txt
+erakomento 1
+/bin/cat
+/bin/ls
+$ ./wish eiole.txt
+wish: cannot open batch file 'eiole.txt': No such file or directory
+paluuarvo 1
+$ ./wish a b
+wish: usage: ../wish [batchfile]
+paluuarvo 1

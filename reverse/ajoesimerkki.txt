@@ -1,0 +1,28 @@
+$ cat input.txt
+hello
+this
+is
+a file
+$ ./reverse input.txt
+a file
+is
+this
+hello
+$ ./reverse input.txt output.txt && cat output.txt
+a file
+is
+this
+hello
+$ printf "yksi\nkaksi\nkolme\n" | ./reverse
+kolme
+kaksi
+yksi
+$ ./reverse input.txt input.txt
+Input and output file must differ
+paluuarvo 1
+$ ./reverse eiole.txt
+error: cannot open file 'eiole.txt'
+paluuarvo 1
+$ ./reverse a b c
+usage: reverse <input> <output>
+paluuarvo 1
