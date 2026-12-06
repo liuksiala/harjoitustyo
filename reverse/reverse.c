@@ -1,29 +1,10 @@
-/*
- * reverse.c - CT30A3370 harjoitustyo, Project 1: Warmup to C and Unix programming
- * Tekija: Vili Liuksiala
- *
- * Lukee rivit syotteesta ja tulostaa ne kaanteisessa jarjestyksessa.
- *   ./reverse                      stdin  -> stdout
- *   ./reverse input.txt            tiedosto -> stdout
- *   ./reverse input.txt output.txt tiedosto -> tiedosto
- *
- * Rivien ja tiedoston pituutta ei rajoiteta: rivit luetaan getline()-funktiolla,
- * joka varaa puskurin dynaamisesti, ja rivit tallennetaan linkitettyyn listaan.
- * Lista rakennetaan lisaamalla uusi rivi aina listan alkuun (pino), jolloin
- * listan lapikaynti alusta loppuun tulostaa rivit valmiiksi kaanteisessa jarjestyksessa.
- *
- * Kaannos: gcc -Wall -Werror -o reverse reverse.c
- *
- * Lahteet: OSTEP-projektin tehtavananto (github.com/remzi-arpacidusseau/ostep-projects,
- * initial-reverse) seka man-sivut getline(3), fopen(3), stat(2).
- */
 #define _GNU_SOURCE
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <sys/stat.h>
 
-/* Linkitetyn listan solmu: yksi syotteen rivi */
+
 typedef struct node {
     char *line;
     struct node *next;
