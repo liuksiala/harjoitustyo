@@ -1,9 +1,9 @@
-reverse/reverse
-unix-utilities/my-cat
-unix-utilities/my-grep
-unix-utilities/my-zip
-unix-utilities/my-unzip
-wish/wish
-wish/wish-std
+project1/reverse
+project2/my-cat
+project2/my-grep
+project2/my-zip
+project2/my-unzip
+project3/wish
+project3/wish-std
 *.o
 *.z
