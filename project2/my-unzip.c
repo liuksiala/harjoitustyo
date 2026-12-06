@@ -1,14 +1,4 @@
-/*
- * my-unzip.c - CT30A3370 harjoitustyo, Project 2: Unix Utilities
- * Tekija: Vili Liuksiala
- *
- * Purkaa my-zip-ohjelman tuottamat tiedostot stdoutiin. Tiedosto koostuu
- * 5 tavun tietueista: 4-tavuinen kokonaisluku n ja merkki c, joka tulostetaan n kertaa.
- *
- * Kaytto: ./my-unzip pakattu.z [pakattu2.z ...]
- * Kaannos: gcc -o my-unzip my-unzip.c -Wall -Werror
- * Lahde: OSTEP-projektin tehtavananto (initial-utilities/wunzip), man fread(3).
- */
+/* Lahde: OSTEP-projektit (github.com/remzi-arpacidusseau/ostep-projects), Linuxin man-sivut */
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdint.h>

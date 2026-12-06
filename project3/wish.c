@@ -1,28 +1,4 @@
-/*
- * wish.c - CT30A3370 harjoitustyo, Project 3: Unix Shell
- * Tekija: Vili Liuksiala
- *
- * Yksinkertainen komentotulkki (Wisconsin Shell, wish).
- *   ./wish             interaktiivinen tila, kehote "wish> "
- *   ./wish batch.txt   eratila, komennot luetaan tiedostosta ilman kehotetta
- *
- * Ominaisuudet:
- *   - ulkoiset komennot parametreineen: fork + execv, ohjelma haetaan hakupolusta (access X_OK)
- *   - sisaanrakennetut komennot: exit, cd <hakemisto>, path [hakemisto ...]
- *   - uudelleenohjaus: komento [parametrit] > tiedosto  (stdout ja stderr samaan tiedostoon)
- *   - rinnakkaiset komennot: cmd1 & cmd2 args & cmd3   (kaikki kaynnistetaan ennen odotusta)
- *   - vaihteleva maara valilyonteja ja sarkaimia; operaattorit > ja & eivat vaadi valilyonteja
- *   - eri virhetyypeille omat virheilmoitukset stderriin (LUT:n lisays tehtavaan 22.11.2018)
- *
- * Kaannos:
- *   gcc -Wall -Werror -o wish wish.c                     (tarkat virheilmoitukset)
- *   gcc -Wall -Werror -DSTANDARD_ERRORS -o wish wish.c   (alkuperainen "An error has occurred"
- *                                                         jokaisesta virheesta, OSTEP-testeja varten)
- *
- * Lahteet: OSTEP-projektin tehtavananto (github.com/remzi-arpacidusseau/ostep-projects,
- * processes-shell), OSTEP luku 5 (Process API), man-sivut getline(3), strsep(3),
- * fork(2), execv(3), waitpid(2), dup2(2), access(2), chdir(2).
- */
+/* Lahde: OSTEP-projektit (github.com/remzi-arpacidusseau/ostep-projects), Linuxin man-sivut */
 #define _GNU_SOURCE
 #include <stdio.h>
 #include <stdlib.h>

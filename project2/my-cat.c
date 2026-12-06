@@ -1,14 +1,4 @@
-/*
- * my-cat.c - CT30A3370 harjoitustyo, Project 2: Unix Utilities
- * Tekija: Vili Liuksiala
- *
- * Tulostaa annetut tiedostot jarjestyksessa stdoutiin.
- * Ilman tiedostoja ohjelma lopettaa paluuarvolla 0. Jos tiedostoa ei voi avata,
- * tulostetaan "my-cat: cannot open file" ja lopetetaan paluuarvolla 1.
- *
- * Kaannos: gcc -o my-cat my-cat.c -Wall -Werror
- * Lahde: OSTEP-projektin tehtavananto (initial-utilities/wcat), man fopen(3), fgets(3).
- */
+/* Lahde: OSTEP-projektit (github.com/remzi-arpacidusseau/ostep-projects), Linuxin man-sivut */
 #include <stdio.h>
 #include <stdlib.h>
 

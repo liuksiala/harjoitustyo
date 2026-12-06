@@ -1,15 +1,4 @@
-/*
- * my-grep.c - CT30A3370 harjoitustyo, Project 2: Unix Utilities
- * Tekija: Vili Liuksiala
- *
- * Tulostaa rivit, joilla hakusana esiintyy (kirjainkoko merkitsee).
- *   ./my-grep hakusana [tiedosto ...]
- * Ilman tiedostoja luetaan stdinia. Rivin pituutta ei rajoiteta, koska rivit
- * luetaan getline()-funktiolla. Tyhja hakusana tasmaa kaikkiin riveihin.
- *
- * Kaannos: gcc -o my-grep my-grep.c -Wall -Werror
- * Lahde: OSTEP-projektin tehtavananto (initial-utilities/wgrep), man getline(3), strstr(3).
- */
+/* Lahde: OSTEP-projektit (github.com/remzi-arpacidusseau/ostep-projects), Linuxin man-sivut */
 #define _GNU_SOURCE
 #include <stdio.h>
 #include <stdlib.h>

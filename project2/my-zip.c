@@ -1,16 +1,4 @@
-/*
- * my-zip.c - CT30A3370 harjoitustyo, Project 2: Unix Utilities
- * Tekija: Vili Liuksiala
- *
- * Pakkaa annetut tiedostot run-length-koodauksella (RLE) stdoutiin.
- * Jokainen perakkaisten samojen merkkien jakso tallennetaan 5 tavuna:
- * 4-tavuinen kokonaisluku (jakson pituus, binaarina fwrite-funktiolla) ja merkki ASCII-tavuna.
- * Useat tiedostot pakataan yhdeksi virraksi, eli jakso voi jatkua tiedostosta toiseen.
- *
- * Kaytto: ./my-zip tiedosto1 [tiedosto2 ...] > pakattu.z
- * Kaannos: gcc -o my-zip my-zip.c -Wall -Werror
- * Lahde: OSTEP-projektin tehtavananto (initial-utilities/wzip), man fwrite(3).
- */
+/* Lahde: OSTEP-projektit (github.com/remzi-arpacidusseau/ostep-projects), Linuxin man-sivut */
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdint.h>
