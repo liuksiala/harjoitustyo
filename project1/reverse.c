@@ -1,3 +1,4 @@
+/* Lahde: OSTEP-projektit (github.com/remzi-arpacidusseau/ostep-projects), Linuxin man-sivut */
 #define _GNU_SOURCE
 #include <stdio.h>
 #include <stdlib.h>
